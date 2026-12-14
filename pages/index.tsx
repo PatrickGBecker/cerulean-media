@@ -19,7 +19,6 @@ import { GetStaticProps } from 'next';
 import Head from 'next/head';
 import Link from 'next/link';
 import Image from 'next/image';
-import miniLogo from '../public/assets/mini-logo.png';
 
 import { getPageStaticProps } from './api/getPageInfo';
 import { getExperiencesStaticPops } from './api/getExperience';
@@ -90,7 +89,7 @@ export default function Home({
           <div className="flex items-center justify-center">
             <Image
               className="rounded-full filter grayscale hover:grayscale-0 cursor-pointer"
-              src={miniLogo}
+              src="/assets/mini-logo.png"
               alt="logo of a camera wearing headphones"
               width={50}
               height={50}

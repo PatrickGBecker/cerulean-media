@@ -1,7 +1,6 @@
 import Link from 'next/link';
 import { PageInfo } from '@/typings';
 import Image from 'next/image';
-import ceruleanLogo from '@/public/assets/ceruleanLogo_2.png';
 
 type Props = {
   pageInfo: PageInfo[];
@@ -14,7 +13,7 @@ function Hero({ pageInfo }: Props) {
       {/* Logo */}
       <div className="animate-jump-in animate-once animate-ease-in">
         <Image
-          src={ceruleanLogo}
+          src="/assets/ceruleanLogo_2.png"
           alt="Cerulean Media logo"
           width={700}
           height={700}
@@ -22,7 +21,7 @@ function Hero({ pageInfo }: Props) {
         />
       </div>
 
-      {/* Text + nav buttons — fade in after logo lands */}
+      {/* Text + nav buttons */}
       <div className="animate-fade-up animate-once animate-ease-in animate-delay-500">
         <h2 className="text-sm uppercase text-[#51b4ff] pb-2 tracking-[5px] md:tracking-[15px]">
           {pageInfo[0]?.role}
